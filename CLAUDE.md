@@ -1,5 +1,3 @@
-@AGENTS.md
-
 # SNAP Notice Navigator
 
 AI-powered **SNAP notice interpreter and next-step navigator**: a user uploads a confusing
@@ -9,8 +7,8 @@ next-steps checklist. It interprets and recommends — it never decides eligibil
 the USAII Global AI Hackathon (Undergraduate track, Brief 4 / Direction A: Benefits Navigator).
 
 > Full authoritative spec: [docs/context.md](docs/context.md). Read it before major work.
-> Next.js here is a very new major version — see AGENTS.md; check `node_modules/next/dist/docs/`
-> before writing framework code.
+> Next.js here is a very new major version — check `node_modules/next/dist/docs/` before
+> writing framework code.
 
 ## Commands
 ```bash
