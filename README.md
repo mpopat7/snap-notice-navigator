@@ -1,11 +1,15 @@
 # SNAP Notice Navigator
 
-**Understand your confusing SNAP letter in plain language — and get safe, source-backed next steps.**
+**Understand a confusing SNAP letter in plain language and get safe, source-backed next steps.**
 
-SNAP Notice Navigator is an AI-powered **notice interpreter and next-step navigator** for people who receive
-confusing SNAP (food assistance) letters — denials, requests for documents, recertification notices, closures,
-and benefit changes. You upload or paste the notice, review the text, answer a few calm questions, and get a
-plain-language explanation plus a prioritized, **officially-sourced** checklist of what you *could* do next.
+SNAP Notice Navigator helps people who receive confusing food-assistance letters understand what the notice
+may mean and what they can do next. Upload or paste a denial, document request, recertification notice,
+closure, or benefit change; review the text the app reads; then get a plain-language explanation and a
+prioritized checklist backed by official USDA and state sources.
+
+**[Try the live app](https://snap-notice-navigator.vercel.app)** · [Follow the five-minute demo](docs/DEMO.md)
+
+[![SNAP Notice Navigator landing page showing the plain-language promise, sample-notice option, trust principles, and four-step workflow](docs/images/snap-notice-navigator-home.png)](https://snap-notice-navigator.vercel.app)
 
 It does **not** decide eligibility and does **not** give legal advice. The AI interprets and suggests; **you**
 decide; your **state SNAP agency** makes the official decision.
